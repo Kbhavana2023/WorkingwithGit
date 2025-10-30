@@ -1,0 +1,135 @@
+{
+  "version": "3.0.0.0",
+  "bundleHash": "VSQFAUFaKFA8YR5ZtYIYNH7ohLS8NGEyTw7e03o",
+  "addedAssemblyNames": [],
+  "discardedAssemblyNames": [
+    "Apps.form.MainPage.gsIuEsl13Qg",
+    "Apps.form.MainPage.Expressions.bBT76490KlB1N4QT83xHTg8",
+    "Apps.form.MainPage.g0I0Dk2C13Qg",
+    "Apps.form.MainPage.Expressions.tWd522V85RL1FxBpj1rYj9k3",
+    "Apps.action.gi0k1R363Qg",
+    "Apps.form.MainPage.Expressions.arHbP35LVHS1QqIQH4GLw8i3",
+    "Apps.form.MainPage.Expressions.zIqAq1KvdiC1I78i42kQ02a3",
+    "Apps.action.gN0orMu4W3gg",
+    "Apps.form.MainPage.Expressions.suedhPVUaJ1IE7gD3uH9fX2",
+    "Apps.action.ginkNu4W3gg",
+    "Apps.form.MainPage.Expressions.iCc3028x4jJ1XvA5Y3jpU0Q3",
+    "Apps.action.gRzgOu4W3gg",
+    "Apps.form.LoanApplicationPagePage.ghi59ye4W3gg",
+    "Apps.form.LoanApplicationPagePage.Expressions.7oqr838IXHL1n2ajp3Udfgz2",
+    "Apps.form.LoanApplicationPagePage.gG3lryu4W3gg",
+    "Apps.form.LoanApplicationPagePage.Expressions.qIlm74oB9OO1ML2jp2E0RKO"
+  ],
+  "discardedAssemblyReplacements": {
+    "Apps.form.MainPage.gsIuEsl13Qg": "Apps.form.MainPage.g0I0Dk2C13Qg",
+    "Apps.form.MainPage.Expressions.bBT76490KlB1N4QT83xHTg8": "Apps.form.MainPage.Expressions.tWd522V85RL1FxBpj1rYj9k3",
+    "Apps.form.MainPage.g0I0Dk2C13Qg": "Apps.form.MainPage.gd0Du0W3gg",
+    "Apps.form.MainPage.Expressions.tWd522V85RL1FxBpj1rYj9k3": "Apps.form.MainPage.Expressions.arHbP35LVHS1QqIQH4GLw8i3",
+    "Apps.action.gi0k1R363Qg": "Apps.action.gN0orMu4W3gg",
+    "Apps.form.MainPage.Expressions.arHbP35LVHS1QqIQH4GLw8i3": "Apps.form.MainPage.Expressions.zIqAq1KvdiC1I78i42kQ02a3",
+    "Apps.form.MainPage.Expressions.zIqAq1KvdiC1I78i42kQ02a3": "Apps.form.MainPage.Expressions.suedhPVUaJ1IE7gD3uH9fX2",
+    "Apps.action.gN0orMu4W3gg": "Apps.action.ginkNu4W3gg",
+    "Apps.form.MainPage.Expressions.suedhPVUaJ1IE7gD3uH9fX2": "Apps.form.MainPage.Expressions.iCc3028x4jJ1XvA5Y3jpU0Q3",
+    "Apps.action.ginkNu4W3gg": "Apps.action.gRzgOu4W3gg",
+    "Apps.form.MainPage.Expressions.iCc3028x4jJ1XvA5Y3jpU0Q3": "Apps.form.MainPage.Expressions.D676U28EsdS1b7jJ24S9OC",
+    "Apps.action.gRzgOu4W3gg": "Apps.action.gaNanYu4W3gg",
+    "Apps.form.LoanApplicationPagePage.ghi59ye4W3gg": "Apps.form.LoanApplicationPagePage.gG3lryu4W3gg",
+    "Apps.form.LoanApplicationPagePage.Expressions.7oqr838IXHL1n2ajp3Udfgz2": "Apps.form.LoanApplicationPagePage.Expressions.qIlm74oB9OO1ML2jp2E0RKO",
+    "Apps.form.LoanApplicationPagePage.gG3lryu4W3gg": "Apps.form.LoanApplicationPagePage.gBeeL24W3gg",
+    "Apps.form.LoanApplicationPagePage.Expressions.qIlm74oB9OO1ML2jp2E0RKO": "Apps.form.LoanApplicationPagePage.Expressions.fnJ5c1Z0q3R1s1mKb2rwvON2"
+  },
+  "assembliesJitInfo": {
+    "Apps.form.MainPage.gsIuEsl13Qg": {
+      "createdAt": "2025-06-27T15:17:58.107+05:30",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "Controls.MainPage"
+      ]
+    },
+    "Apps.form.MainPage.g0I0Dk2C13Qg": {
+      "createdAt": "2025-06-27T15:24:14.754+05:30",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "Controls.MainPage"
+      ]
+    },
+    "Apps.action.gi0k1R363Qg": {
+      "createdAt": "2025-07-10T06:52:04.1076295+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "__Action_ActionSchema.outcomes",
+        "action.ActionProperties"
+      ]
+    },
+    "Apps.form.MainPage.gd0Du0W3gg": {
+      "createdAt": "2025-10-29T13:20:56.0796903+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "Controls.MainPage"
+      ]
+    },
+    "Apps.action.gN0orMu4W3gg": {
+      "createdAt": "2025-10-29T13:22:23.3654641+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "action.ActionProperties"
+      ]
+    },
+    "Apps.action.ginkNu4W3gg": {
+      "createdAt": "2025-10-29T13:22:30.1409597+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "__Action_ActionSchema.outcomes",
+        "action.ActionProperties"
+      ]
+    },
+    "Apps.action.gRzgOu4W3gg": {
+      "createdAt": "2025-10-29T13:22:36.8995737+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "__Action_ActionSchema.outcomes",
+        "action.ActionProperties"
+      ]
+    },
+    "Apps.action.gaNanYu4W3gg": {
+      "createdAt": "2025-10-29T13:23:44.6474961+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "__Action_ActionSchema.outcomes",
+        "action.ActionProperties"
+      ]
+    },
+    "Apps.form.LoanApplicationPagePage.ghi59ye4W3gg": {
+      "createdAt": "2025-10-29T13:26:37.1687317+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "Controls.LoanApplicationPagePage"
+      ]
+    },
+    "Apps.form.LoanApplicationPagePage.gG3lryu4W3gg": {
+      "createdAt": "2025-10-29T13:26:38.7426472+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "Controls.LoanApplicationPagePage"
+      ]
+    },
+    "Apps.form.LoanApplicationPagePage.gBeeL24W3gg": {
+      "createdAt": "2025-10-29T13:27:07.475522+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "Controls.LoanApplicationPagePage"
+      ]
+    }
+  }
+}

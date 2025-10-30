@@ -1,0 +1,9 @@
+{
+  "ProjectType": "WebApp",
+  "WebAppSettings": {
+    "AppId": "ID574d68fbbc224175978880b74ea0f375"
+  },
+  "Name": "Loan Approval App",
+  "Description": null,
+  "MainFile": "Main.xaml"
+}

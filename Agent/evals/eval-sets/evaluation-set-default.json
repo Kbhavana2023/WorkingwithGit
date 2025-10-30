@@ -1,0 +1,1 @@
+{"fileName":"evaluation-set-default.json","id":"140f8507-10be-4c59-b921-1b5ef856c5a7","name":"Default Evaluation Set","batchSize":10,"timeoutMinutes":20,"evaluatorRefs":["f399e3d8-26ce-4e11-b8d8-f318a78fd554"],"evaluations":[],"modelSettings":[],"createdAt":"2025-10-29T06:39:45.618Z","updatedAt":"2025-10-29T06:39:45.618Z","category":1}

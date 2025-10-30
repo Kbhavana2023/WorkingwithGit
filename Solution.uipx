@@ -1,0 +1,17 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "205bfcc8-b66b-43e2-ff00-08de16513856",
+  "Projects": [
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Agent/project.uiproj",
+      "Id": "df4ccd48-ac5b-4dd0-b510-7ed406a3f15a"
+    },
+    {
+      "Type": "WebApp",
+      "ProjectRelativePath": "Loan Approval App/project.uiproj",
+      "Id": "ab26fb78-bba1-41cf-8e4b-1273d9a4c01e"
+    }
+  ]
+}
